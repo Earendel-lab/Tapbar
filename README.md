@@ -101,14 +101,13 @@ Newer Android versions block permission toggles for sideloaded apps by default. 
 </details>
 
 <p align="center">
-  <font size="5"><b>Once these are set, Tapbar should install and run without issues.</b></font>
+  <sub>Once these are set, Tapbar should install and run without issues</sub>
+
 </p>
 
 ## Join the Community
 
 ⭐ If Tapbar is useful to you, **star the repo**. It helps others discover the project.
-
-☕ Tapbar has no ads and no trackers, so it runs on support. If it's useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/earendel_lab).
 
 <details>
 <summary><b>🤝 Contribute, report bugs, or share ideas</b></summary>
