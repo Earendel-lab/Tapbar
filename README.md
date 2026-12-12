@@ -22,10 +22,10 @@ Create tappable screen zones to open apps, trigger 100+ quick actions, and autom
 </p>
 
 <p align="center">
-  <a href="https://f-droid.org/packages/com.earendel.tapbar/"><img src="https://github.com/user-attachments/assets/b4ad387c-7f4d-40b4-b3ce-0fe549c56ac2" width="160" alt="F-Droid Download"></a>
-  <a href="https://www.openapk.net/tapbar/com.earendel.tapbar/"><img src="https://github.com/user-attachments/assets/f687200e-1626-4e5b-b787-0f41949905db" width="160" alt="OpenAPK Download"></a>
+  <a href="https://f-droid.org/packages/com.earendel.tapbar/"><img src="docs/images/fdroid.webp" width="160" alt="F-Droid Download"></a>
+  <a href="https://www.openapk.net/tapbar/com.earendel.tapbar/"><img src="docs/images/openapk.webp" width="160" alt="OpenAPK Download"></a>
   <br>
-  <a href="https://github.com/Earendel-lab/Tapbar/releases/latest"><img src="https://github.com/user-attachments/assets/a233a9be-9b5d-40d7-b5ae-c6fd4ce36bbe" width="190" alt="Tapbar Download"></a>
+  <a href="https://github.com/Earendel-lab/Tapbar/releases/latest"><img src="docs/images/download.webp" width="190" alt="Tapbar Download"></a>
 </p>
 
 ## Features
