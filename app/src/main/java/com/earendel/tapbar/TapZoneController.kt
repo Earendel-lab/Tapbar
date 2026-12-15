@@ -669,7 +669,10 @@ class TapZoneController(
             val tripleEnabled = prefs.getTripleTapEnabled(zone)
             val speedMs = prefs.tapSpeedMs.toLong()
 
-            if (tapCount == 3 && tripleEnabled) {
+            if (!doubleEnabled && !tripleEnabled) {
+                tapCount = 0
+                executeSingleTap(zone)
+            } else if (tapCount == 3 && tripleEnabled) {
                 tapCount = 0
                 executeTripleTap(zone)
             } else {
