@@ -665,30 +665,18 @@ class TapZoneController(
             cancelMultiTapTimer()
             tapCount++
 
-            val doubleEnabled = prefs.getDoubleTapEnabled(zone)
-            val tripleEnabled = prefs.getTripleTapEnabled(zone)
-            val speedMs = prefs.tapSpeedMs.toLong()
-
-            if (tapCount == 3 && tripleEnabled) {
+            val runnable = Runnable {
+                val count = tapCount
                 tapCount = 0
-                executeTripleTap(zone)
-            } else {
-                val runnable = Runnable {
-                    val count = tapCount
-                    tapCount = 0
-                    pendingMultiTapRunnable = null
-                    when (count) {
-                        3 -> executeTripleTap(zone)
-                        2 -> {
-                            if (doubleEnabled) executeDoubleTap(zone)
-                            else executeSingleTap(zone)
-                        }
-                        1 -> executeSingleTap(zone)
-                    }
+                pendingMultiTapRunnable = null
+                when (count) {
+                    1 -> executeSingleTap(zone)
+                    2 -> executeDoubleTap(zone)
+                    3 -> executeTripleTap(zone)
                 }
-                pendingMultiTapRunnable = runnable
-                gestureHandler.postDelayed(runnable, speedMs)
             }
+            pendingMultiTapRunnable = runnable
+            gestureHandler.postDelayed(runnable, prefs.tapSpeedMs.toLong())
         }
     }
 
